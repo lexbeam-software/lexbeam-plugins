@@ -1,8 +1,8 @@
 {
   "name": "azubiklar",
   "displayName": "azubiklar",
-  "version": "1.0.4",
-  "description": "Ausbildungsplätze im Umkreis von 25 km um Münster, geordnet nach Merkmalen wie „Hauptschulabschluss reicht“, Probetag oder Praktikum und Hilfe beim Lernen, mit Link zur Anzeige der Bundesagentur für Arbeit.",
+  "version": "1.0.5",
+  "description": "Gespeicherte Ausbildungsanzeigen aus Münster und Umgebung vom 2. Oktober 2026. Suche nach Merkmalen, Belegen und Originalanzeige. Die Erhebung pausiert.",
   "author": {
     "name": "Lexbeam Software",
     "url": "https://lexbeam.com"

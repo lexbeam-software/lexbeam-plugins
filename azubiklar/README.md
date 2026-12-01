@@ -1,6 +1,6 @@
 # azubiklar für Claude
 
-azubiklar findet Ausbildungsplätze im Umkreis von 25 km um Münster und ordnet sie nach Merkmalen, nach denen die
+azubiklar zeigt gespeicherte Ausbildungsanzeigen im Umkreis von 25 km um Münster und ordnet sie nach Merkmalen, nach denen die
 Jobbörse der Bundesagentur für Arbeit selbst nicht filtern kann: Hauptschulabschluss reicht, Probetag oder
 Praktikum, Hilfe beim Lernen, Hilfe beim Wohnen, offen für Menschen mit Behinderung, einfaches Deutsch reicht,
 Teilzeit möglich, Führerschein wird bezahlt, auch für Ältere und Umsteiger, Geflüchtete willkommen sowie Abitur
@@ -13,6 +13,8 @@ Jobcentern.
 
 Auf deinem Rechner führt das Plugin keinen Code aus: Die Anleitung ist Text, die Abfragen beantwortet der azubiklar-Server in Paris.
 
+> Datenstand 2. Oktober 2026. Die Erhebung pausiert. Bitte kläre direkt beim Betrieb, ob eine Stelle noch frei ist.
+>
 > Angaben ohne Gewähr. Maßgeblich ist die Stellenanzeige des Betriebs.
 
 ## Werkzeuge
