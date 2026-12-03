@@ -1,0 +1,46 @@
+name: Marketplace packages
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate packages and MCP configuration
+        run: |
+          python - <<'PYTHON'
+          import json
+          from pathlib import Path
+          from urllib.parse import urlparse
+          market = json.loads(Path(".claude-plugin/marketplace.json").read_text())
+          entries = market["plugins"]
+          assert entries and len({p["name"] for p in entries}) == len(entries)
+          for entry in entries:
+              path = Path(entry["source"])
+              package = json.loads((path / "plugin.json").read_text())
+              claude = json.loads((path / ".claude-plugin/plugin.json").read_text())
+              assert entry["name"] == claude["name"] == package["name"]
+              assert claude["version"] == package["version"]
+              assert any(path.glob("skills/*/SKILL.md"))
+              interface = package["extensions"]["com.openai"]["interface"]
+              for icon in ("logo", "composerIcon"):
+                  assert (path / interface[icon]).is_file()
+              connections = [json.loads((path / name).read_text())["mcpServers"] for name in (".mcp.json", "mcp.json")]
+              assert connections[0].keys() == connections[1].keys() and connections[0]
+              for server, first in connections[0].items():
+                  endpoint = first["url"]
+                  assert endpoint == connections[1][server]["url"] and urlparse(endpoint).scheme == "https"
+          PYTHON
