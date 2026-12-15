@@ -27,7 +27,8 @@ Netzbetreiber zu Netzbetreiber und ändern sich.
 ## Antworten
 
 - `not_required` heißt: Merkmal in den Dokumenten nicht erkannt, nur Mustertext gelesen oder keine eigenen Dokumente vorhanden. Das ist nie eine Befreiung; lies `interpretation` und `note`.
-- Nenne zu jeder Anforderung die Quelle als Link und den Stand oder das Prüfdatum aus dem Ergebnis.
+- Nenne zu jeder Anforderung die Quelle mit der Adresse des Dokuments und den Stand oder das Prüfdatum aus dem
+  Ergebnis.
 - „nicht erkennbar“ bleibt „nicht erkennbar“. Mache daraus weder eine Zusage noch ein Nein. Verweise dann auf
   das Dokument oder die Netzanschluss-Stelle des Netzbetreibers.
 - Punkte mit der Markierung `generic` sind nicht in eigenen Dokumenten des Netzbetreibers belegt: Die Antwort
@@ -43,5 +44,5 @@ Netzbetreiber zu Netzbetreiber und ändern sich.
 - Übergib einen Lizenzschlüssel nur, wenn der Nutzer ihn in diesem Gespräch genannt hat, im Argument
   `licence_key`. Erfinde nie einen Schlüssel und wiederhole ihn nicht in deinen Antworten.
 - Meldet ein Pro-Werkzeug, dass der Schlüssel fehlt oder ungültig ist, gib die Meldung sachlich wieder und
-  arbeite mit den freien Werkzeugen weiter. Wer mehr wissen will, findet die Beschreibung unter
-  https://mcp.installflow.de/.
+  arbeite mit den freien Werkzeugen weiter. Wer mehr wissen will, findet die Beschreibung in der Dokumentation
+  von Installflow.
