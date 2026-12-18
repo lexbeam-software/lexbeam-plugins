@@ -22,7 +22,7 @@
     {
       "name": "azubiklar",
       "source": "./azubiklar",
-      "description": "Ausbildungsplätze rund um Münster nach Merkmalen wie „Hauptschulabschluss reicht“, mit Link zur Anzeige der Bundesagentur für Arbeit.",
+      "description": "Rechte und Geld in der Ausbildung im Betrieb, in einfachem Deutsch und mit Paragraf: Mindestvergütung, Vergütung nach Tarif, Urlaub, Arbeitszeit unter 18, Probezeit und Kündigung.",
       "homepage": "https://azubiklar.de",
       "repository": "https://github.com/lexbeam-software/lexbeam-plugins",
       "license": "Apache-2.0",

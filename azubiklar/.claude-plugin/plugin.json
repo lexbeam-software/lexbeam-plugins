@@ -1,8 +1,8 @@
 {
   "name": "azubiklar",
   "displayName": "azubiklar",
-  "version": "1.0.5",
-  "description": "Ausbildungsplätze im Umkreis von 25 km um Münster, geordnet nach Merkmalen wie „Hauptschulabschluss reicht“, Probetag oder Praktikum und Hilfe beim Lernen, mit Link zur Anzeige der Bundesagentur für Arbeit.",
+  "version": "1.0.6",
+  "description": "Rechte und Geld in der Ausbildung im Betrieb in ganz Deutschland, in einfachem Deutsch und mit Paragraf: Mindestvergütung, Vergütung nach Tarif für 50 Berufe, Ausbildungsvertrag, Arbeitszeit unter 18, Urlaub, Berufsschule, Probezeit und Kündigung, Geld vom Staat und Hilfe bei Problemen.",
   "author": {
     "name": "Lexbeam Software",
     "url": "https://lexbeam.com"
