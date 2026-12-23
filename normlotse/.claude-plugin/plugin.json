@@ -1,8 +1,8 @@
 {
   "name": "normlotse",
   "displayName": "Normlotse",
-  "version": "1.0.7",
-  "description": "Neue Veröffentlichungen von Datenschutzaufsicht, EDSA, BSI, EU-Kommission und Bundesgerichten, je Mandantenprofil zugeordnet, mit Monatsnachweis für externe Datenschutz-, Informationssicherheits- und KI-Beauftragte.",
+  "version": "1.0.8",
+  "description": "Veröffentlichungen von Datenschutzaufsicht, EDSA, BSI, EU-Kommission und Bundesgerichten nach Thema sichten. Mit einer Woche Verzögerung, Datenstand, Quelle und Belegsatz.",
   "author": {
     "name": "Lexbeam Software",
     "url": "https://lexbeam.com"

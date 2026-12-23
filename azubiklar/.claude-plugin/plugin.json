@@ -1,7 +1,7 @@
 {
   "name": "azubiklar",
   "displayName": "azubiklar",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Rechte und Geld in der Ausbildung im Betrieb in ganz Deutschland, in einfachem Deutsch und mit Paragraf: Mindestvergütung, Vergütung nach Tarif für 50 Berufe, Ausbildungsvertrag, Arbeitszeit unter 18, Urlaub, Berufsschule, Probezeit und Kündigung, Geld vom Staat und Hilfe bei Problemen.",
   "author": {
     "name": "Lexbeam Software",
@@ -16,12 +16,14 @@
   "license": "Apache-2.0",
   "keywords": [
     "ausbildung",
-    "ausbildungsplatz",
-    "lehrstelle",
     "azubi",
-    "münster",
-    "berufsberatung",
-    "hauptschulabschluss",
-    "jobcenter"
+    "ausbildungsvergütung",
+    "mindestvergütung",
+    "tarifvergütung",
+    "ausbildungsvertrag",
+    "berufsschule",
+    "arbeitszeit",
+    "urlaub",
+    "probezeit"
   ]
 }

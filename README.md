@@ -1,32 +1,41 @@
-# Lexbeam plugins
+# Lexbeam plugins for Claude
 
-Plugins for Claude by [Lexbeam Software](https://lexbeam.com): each one adds a German skill and the connection to a
-hosted MCP server that answers from typed, sourced data. Each folder is one plugin.
+Choose a plugin and try the example in Claude. Each plugin answers in German using one hosted MCP server.
+All three work without an account or licence key.
 
-| Plugin | For | Hosted MCP server |
+| Plugin | What it does | Try asking |
 |---|---|---|
-| [Installflow](installflow/) | Electricians and planners in North Rhine-Westphalia: what the distribution grid operators require for a wallbox, PV system, heat pump, battery storage or house connection (all 113 listed, rules for 102) | https://mcp.installflow.de/mcp |
-| [azubiklar](azubiklar/) | Apprenticeship seekers and their advisers around Münster: Ausbildung listings typed for access attributes such as "Hauptschulabschluss reicht" | https://mcp.azubiklar.de/mcp |
-| [Normlotse](normlotse/) | External data protection, information security and AI officers: new publications of German and EU regulators and courts, matched to client profiles, with a monthly proof of monitoring | https://mcp.normlotse.de/mcp |
-
-The servers need no login. Their basic tools are free; the tools marked Pro take a licence key that the user
-states in the conversation. Answers are in German.
+| [Installflow](installflow/) | Find possible electricity grid operators in North Rhine-Westphalia and check their published connection rules. | Welche Netzbetreiber kommen für 50733 infrage? Wie kann ich den richtigen bestätigen? |
+| [azubiklar](azubiklar/) | Look up pay and rights in company-based apprenticeships across Germany, with sources. | Meine Ausbildung beginnt 2027. Wie hoch ist die Mindestvergütung im zweiten Jahr? |
+| [Normlotse](normlotse/) | Review German and EU regulatory publications by topic. Results are delayed by one week. | Welche Meldungen zur Videoüberwachung gibt es im letzten verfügbaren Monat? Zeige Datenstand und Quellen. |
 
 ## Install
 
-Once listed, the plugins appear in Claude's directory under Customize. Until then, add this repository as a
-marketplace: in Claude, open Customize, then Plugins, choose Add marketplace and enter
-`lexbeam-software/lexbeam-plugins`.
+In Claude, open **Customize → Plugins → Add marketplace**. Enter
+`lexbeam-software/lexbeam-plugins`, then choose the plugin you want to install.
+
+## What the answers cover
+
+- [Installflow](https://mcp.installflow.de/) uses registry data to suggest operators. Confirm the operator on
+  your electricity bill before relying on its rules for a particular connection.
+- [azubiklar](https://mcp.azubiklar.de/) distinguishes statutory minimum pay from collectively agreed averages.
+  For vacancies it points to the Federal Employment Agency.
+- [Normlotse](https://mcp.normlotse.de/) shows the data date and the evidence behind each match. A match flags
+  an item for review. The professional using the results decides whether it applies.
 
 ## Data and privacy
 
-Every plugin's README has a section "Daten und Datenschutz" that names what the plugin sends and where. In
-short: the plugins ship Markdown skills and one MCP connection each, run no hooks or scripts, and send tool
-arguments only to their own server, hosted by Scaleway in Paris. The servers store no tool arguments or results
-and set no cookies; each server's privacy policy is linked from its README.
+Each plugin contains a text skill and one MCP connection. No plugin runs local scripts or hooks.
+Claude sends tool arguments to the selected server in Paris. Leave out personal details, customer names
+and secrets. See **Daten und Datenschutz** in each plugin's README for the data sent and privacy policy.
+
+## Check the catalog
+
+Run `python3 .github/check_catalog.py` from the repository root to compare the marketplace, manifests,
+server addresses, tool tables and skills. Add `--live` to compare them with the hosted servers using only
+`tools/list`. This sends no user questions and calls no product tools.
 
 ## License
 
-The files in this repository are licensed under Apache-2.0 (see LICENSE). The hosted servers and their data are
-services of Lexbeam Software, Speditionstraße 15A, 40221 Düsseldorf, Germany
-([imprint](https://www.lexbeam.com/de/impressum)).
+The plugin files are licensed under [Apache-2.0](LICENSE). Lexbeam Software operates the hosted services.
+[Imprint](https://www.lexbeam.com/de/impressum)

@@ -1,66 +1,52 @@
 # Installflow für Claude
 
-Installflow zeigt Elektroinstallateuren in Nordrhein-Westfalen, was ihr Netzbetreiber verlangt: die TAB NS mit
-Stand, die eigenen Ergänzungen des Netzbetreibers über den BDEW-Mustertext hinaus, das Anmeldeportal und die
-Formulare sowie die Seite zu § 14a EnWG. Jede Angabe trägt den Link zur Quelle und das Prüfdatum. Erfasst sind
-alle 113 Verteilnetzbetreiber in NRW: Für 63 liegen die Regeln vollständig vor, für 39 teilweise, bei 11 fanden
-sich keine Dokumente (Stand 25.09.2026; den aktuellen Stand nennt `installflow_coverage`). Die öffentliche Seite
-ist [installflow.de](https://installflow.de).
+Welche Unterlagen verlangt der Netzbetreiber für eine Wallbox? Installflow durchsucht für Sie die
+veröffentlichten Anschlussregeln von Stromnetzbetreibern in Nordrhein-Westfalen. Jede Anforderung
+erscheint mit Quelle und Prüfdatum, soweit die Unterlagen sie belegen.
 
-Das Plugin bringt eine Anleitung für Claude (Skill) und die Verbindung zum Installflow-Server. Claude findet
-damit einen Netzbetreiber nach Namen, Sitz oder MaStR-Nummer, liest seine Regeln und stellt mit einem
-Pro-Schlüssel die Checkliste für ein Vorhaben zusammen: Wallbox, PV-Anlage, Wärmepumpe, Speicher oder
-Hausanschluss. Welcher Netzbetreiber für eine Adresse zuständig ist, steht auf der Stromrechnung oder in den
-Unterlagen zum Netzanschluss.
+**Zum Ausprobieren** „Welche Netzbetreiber kommen für 50733 infrage? Wie kann ich den richtigen bestätigen?“
 
-Auf Ihrem Rechner führt das Plugin keinen Code aus: Die Anleitung ist Text, die Abfragen beantwortet der Installflow-Server in Paris.
+Die Anteile aus dem Marktstammdatenregister zeigen, wer in der Gegend Solaranlagen an Hausanschlüssen
+angeschlossen hat. Prüfen Sie den zuständigen Betreiber auf Ihrer Stromrechnung oder in den
+Anschlussunterlagen. Erst dann lassen sich die Regeln für Ihren Anschluss zuordnen.
 
-> Keine Rechtsberatung, keine Gewähr. Maßgeblich sind die Dokumente des Netzbetreibers.
+## In Claude Code installieren
+
+```text
+/plugin install installflow --marketplace lexbeam-software/lexbeam-plugins
+```
 
 ## Werkzeuge
 
-| Werkzeug | Stufe | Wofür |
-|---|---|---|
-| `installflow_find_operator` | frei | einen Netzbetreiber nach Namen, Sitz oder MaStR-Nummer finden |
-| `installflow_operator_rules` | frei | die Regeln eines Netzbetreibers mit Quelle und Datum |
-| `installflow_coverage` | frei | Abdeckung, Datenstand und Übereinstimmung mit der Modelljury (keine bestätigte Richtigkeit) |
-| `installflow_checklist` | Pro | die Checkliste für ein Vorhaben bei einem Netzbetreiber |
-| `installflow_changes` | Pro | Änderungen zwischen zwei Datenständen seit einem Datum |
-| `installflow_compare` | Datenlizenz | eine Vergleichstabelle über Netzbetreiber, als Markdown und CSV |
+| Werkzeug | Wofür |
+|---|---|
+| `installflow_find_operator` | Betreiber nach Postleitzahl, Gemeinde, Namen oder MaStR-Nummer finden |
+| `installflow_operator_rules` | Technische Anschlussbedingungen, Ergänzungen, Anmeldeportal und Formulare mit Quellen nachlesen |
+| `installflow_coverage` | Datenstand, Abdeckung und Übereinstimmung mit der Modelljury prüfen |
 
-Die freien Werkzeuge brauchen keinen Schlüssel. Für Pro und die Datenlizenz nennt der Nutzer seinen
-Lizenzschlüssel im Gespräch und Claude übergibt ihn im Argument `licence_key`. Beschreibung des Servers:
-[mcp.installflow.de](https://mcp.installflow.de/).
+Alle drei Werkzeuge sind kostenlos. [Dokumentation](https://mcp.installflow.de/)
+
+> Keine Rechtsberatung, keine Gewähr. Maßgeblich sind die Dokumente des Netzbetreibers.
 
 ## Daten und Datenschutz
 
-- Die Anleitung ist eine Markdown-Datei für Claude. Das Plugin enthält keine Hooks und führt auf Ihrem Rechner
-  keine Skripte aus.
-- Die einzige Verbindung führt zum Installflow-Server unter https://mcp.installflow.de/mcp, ohne Anmeldung. Ruft
-  Claude eines seiner Werkzeuge auf, erreichen die Argumente des Aufrufs (zum Beispiel ein Ortsname oder ein
-  Lizenzschlüssel) und die Verbindungsdaten (IP-Adresse, Zeitpunkt, URL, User-Agent) diesen Server.
-- Der Server läuft bei Scaleway in Paris. Er speichert weder Argumente noch Ergebnisse, setzt keine Cookies und
-  verfolgt niemanden. Im Arbeitsspeicher zählt er Anfragen je Adresse oder Schlüssel für eine Minute; sein
-  Protokoll hält nur Starts und die Art eines Fehlers fest. Einzelheiten und Speicherdauern:
-  [Datenschutzerklärung](https://mcp.installflow.de/privacy). Ob Scaleway als Betreiber der Plattform eigene
-  Zugriffsprotokolle mit IP-Adressen führt, haben wir bei Scaleway angefragt; die Datenschutzerklärung weist
-  diesen Punkt offen aus.
-- Sonst verlässt über das Plugin nichts Ihre Sitzung. Die Daten des Servers stammen aus öffentlichen Dokumenten
-  der Netzbetreiber und enthalten nur geschäftliche Kontaktstellen, keine personenbezogenen Daten.
+Eine Postleitzahl genügt für die regionale Suche. Lassen Sie Straße, Hausnummer und Kundennummer weg.
+
+Das Plugin enthält eine Textanleitung für Claude und führt auf Ihrem Rechner keine Skripte oder Hooks aus.
+Claude sendet die Argumente eines Aufrufs, etwa eine Postleitzahl oder den Namen eines Netzbetreibers,
+an https://mcp.installflow.de/mcp. Dafür brauchen Sie weder Anmeldung noch Schlüssel.
+
+Der Server läuft bei Scaleway in Paris. Er erhält auch Verbindungsdaten wie IP-Adresse, Zeitpunkt, URL und
+User-Agent. Er speichert weder Argumente noch Ergebnisse und setzt keine Cookies. Einzelheiten zur
+Anfragebegrenzung und zur Protokollierung finden Sie in der [Datenschutzerklärung](https://mcp.installflow.de/privacy).
 
 ## In English
 
-Installflow tells electricians in North Rhine-Westphalia what their electricity grid operator requires for a
-wallbox, a PV system, a heat pump, battery storage or a house connection: the operator's technical connection
-rules (TAB NS), its own supplements, its registration portal and forms, and its page on § 14a EnWG, each with a
-source link and a date. It lists all 113 distribution grid operators in the state and has rules for 102 of them
-(status 25.09.2026). The plugin adds a German
-skill and the connection to the hosted Installflow MCP server at https://mcp.installflow.de/mcp, which needs no
-login and stores no tool arguments. The plugin runs no code on your computer: the skill is text, and the hosted server in Paris answers the queries. Three tools are free; the checklist and the change report need a licence
-key. Answers are in German and are not legal advice.
+Installflow finds possible electricity grid operators in North Rhine-Westphalia and shows their published
+connection rules, forms, sources and dates. A postcode suggests candidates. Confirm the operator on your bill.
+All three tools are free and answer in German.
 
 ## Lizenz
 
-Die Dateien dieses Plugins stehen unter der Apache-2.0-Lizenz (siehe LICENSE). Der gehostete Server und seine
-Daten sind ein Dienst von Lexbeam Software, Speditionstraße 15A, 40221 Düsseldorf
-([Impressum](https://www.lexbeam.com/de/impressum)).
+Die Dateien dieses Plugins stehen unter der [Apache-2.0-Lizenz](LICENSE). Lexbeam Software betreibt den
+gehosteten Dienst. [Impressum](https://www.lexbeam.com/de/impressum)
