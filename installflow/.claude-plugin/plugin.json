@@ -1,8 +1,8 @@
 {
   "name": "installflow",
   "displayName": "Installflow",
-  "version": "1.0.8",
-  "description": "Was Netzbetreiber in NRW von Elektroinstallateuren verlangen: TAB NS, eigene Ergänzungen, Anmeldeportal, Formulare und § 14a EnWG, mit Quelle und Stand, soweit Dokumente vorliegen.",
+  "version": "1.0.9",
+  "description": "Stromnetzbetreiber in NRW nach Postleitzahl, Gemeinde oder Name suchen und Anschlussregeln mit Quelle und Stand nachlesen, etwa für Wallboxen, PV-Anlagen und Wärmepumpen.",
   "author": {
     "name": "Lexbeam Software",
     "url": "https://lexbeam.com"

@@ -15,6 +15,12 @@ Auf deinem Rechner führt das Plugin keinen Code aus: Die Anleitung ist Text, di
 
 > Angaben ohne Gewähr. Maßgeblich ist der Gesetzestext. Das ist keine Rechtsberatung.
 
+## In Claude Code installieren
+
+```text
+/plugin install azubiklar --marketplace lexbeam-software/lexbeam-plugins
+```
+
 ## Werkzeuge
 
 | Werkzeug | Wofür |
@@ -64,6 +70,5 @@ Answers are in German and are general information, not legal advice.
 
 ## Lizenz
 
-Die Dateien dieses Plugins stehen unter der Apache-2.0-Lizenz (siehe LICENSE). Der gehostete Server und seine
-Daten sind ein Dienst von Lexbeam Software, Speditionstraße 15A, 40221 Düsseldorf
-([Impressum](https://www.lexbeam.com/de/impressum)).
+Die Dateien dieses Plugins stehen unter der [Apache-2.0-Lizenz](LICENSE). Lexbeam Software betreibt den
+gehosteten Dienst. [Impressum](https://www.lexbeam.com/de/impressum)

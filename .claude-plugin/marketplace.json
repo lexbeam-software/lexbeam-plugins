@@ -9,7 +9,7 @@
     {
       "name": "installflow",
       "source": "./installflow",
-      "description": "Was Netzbetreiber in NRW von Elektroinstallateuren verlangen: TAB NS, eigene Ergänzungen, Anmeldeportal, Formulare und § 14a EnWG, mit Quelle und Stand.",
+      "description": "Stromnetzbetreiber in NRW nach Postleitzahl, Gemeinde oder Name suchen und Anschlussregeln mit Quelle und Stand nachlesen, etwa für Wallboxen, PV-Anlagen und Wärmepumpen.",
       "homepage": "https://installflow.de",
       "repository": "https://github.com/lexbeam-software/lexbeam-plugins",
       "license": "Apache-2.0",
@@ -22,7 +22,7 @@
     {
       "name": "azubiklar",
       "source": "./azubiklar",
-      "description": "Rechte und Geld in der Ausbildung im Betrieb, in einfachem Deutsch und mit Paragraf: Mindestvergütung, Vergütung nach Tarif, Urlaub, Arbeitszeit unter 18, Probezeit und Kündigung.",
+      "description": "Rechte und Geld in der Ausbildung im Betrieb in ganz Deutschland, in einfachem Deutsch und mit Paragraf: Mindestvergütung, Vergütung nach Tarif für 50 Berufe, Ausbildungsvertrag, Arbeitszeit unter 18, Urlaub, Berufsschule, Probezeit und Kündigung, Geld vom Staat und Hilfe bei Problemen.",
       "homepage": "https://azubiklar.de",
       "repository": "https://github.com/lexbeam-software/lexbeam-plugins",
       "license": "Apache-2.0",
@@ -35,7 +35,7 @@
     {
       "name": "normlotse",
       "source": "./normlotse",
-      "description": "Neue Veröffentlichungen von Datenschutzaufsicht, EDSA, BSI, EU-Kommission und Bundesgerichten je Mandantenprofil, mit Monatsnachweis.",
+      "description": "Veröffentlichungen von Datenschutzaufsicht, EDSA, BSI, EU-Kommission und Bundesgerichten nach Thema sichten. Mit einer Woche Verzögerung, Datenstand, Quelle und Belegsatz.",
       "homepage": "https://normlotse.de",
       "repository": "https://github.com/lexbeam-software/lexbeam-plugins",
       "license": "Apache-2.0",
