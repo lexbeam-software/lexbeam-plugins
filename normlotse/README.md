@@ -19,10 +19,10 @@ Jeder Treffer nennt Quelle, Datum, Belegsatz und die Wahrscheinlichkeit der Zuor
 
 ## Werkzeuge
 
-| Werkzeug | Wofür |
-|---|---|
-| `normlotse_features` | Themen, Abgrenzungen und gemessene Übereinstimmung nachlesen |
-| `normlotse_latest` | Veröffentlichungen nach Zeitraum und Thema filtern und die Zahl der Treffer begrenzen |
+| Werkzeug | Beispielargumente | Wofür |
+|---|---|---|
+| `normlotse_features` | `{}` | Themen, Abgrenzungen und gemessene Übereinstimmung nachlesen |
+| `normlotse_latest` | `{"days": 30, "limit": 10}` | Veröffentlichungen nach Zeitraum und Thema filtern und die Zahl der Treffer begrenzen |
 
 Beide Werkzeuge sind kostenlos. [Dokumentation](https://mcp.normlotse.de/)
 

@@ -35,6 +35,18 @@ Run `python3 .github/check_catalog.py` from the repository root to compare the m
 server addresses, tool tables and skills. Add `--live` to compare them with the hosted servers using only
 `tools/list`. This sends no user questions and calls no product tools.
 
+### Check the server builds
+
+Build the intended server revisions in the `mcp` directories of sibling checkouts `normlotse`, `netzlotse`
+and `ausbildungs-atlas`. Use `npm ci` and `npm run build` in each. From this repository run
+`node --test scripts/contracts.test.mjs` and `node scripts/check-server-contracts.mjs`.
+An optional first argument to the second command names the parent directory of the three checkouts.
+
+The check uses local in-memory MCP discovery with paid access off. Each skill and tool table must list
+the available tools. Keep a JSON argument object in the second column of each tool row. The check validates
+these examples against the advertised input schemas and compares the nine shared OAuth source files.
+The different confirmation pages, routing modules and types stay separate. These checks run only for maintainers.
+
 ## License
 
 The plugin files are licensed under [Apache-2.0](LICENSE). Lexbeam Software operates the hosted services.

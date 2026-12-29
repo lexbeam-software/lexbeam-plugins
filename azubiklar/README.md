@@ -23,12 +23,12 @@ Auf deinem Rechner führt das Plugin keinen Code aus: Die Anleitung ist Text, di
 
 ## Werkzeuge
 
-| Werkzeug | Wofür |
-|---|---|
-| `azubiklar_antworten` | kurze Antworten zu einer Frage oder einem Thema, jede Antwort zu einem Recht mit Paragraf |
-| `azubiklar_mindestverguetung` | die gesetzliche Mindestvergütung (§ 17 BBiG) nach Startjahr 2024 bis 2027 und Ausbildungsjahr 1 bis 4, brutto im Monat, mit Fundstelle im Bundesgesetzblatt |
-| `azubiklar_tarifverguetung` | die durchschnittliche tarifliche Ausbildungsvergütung für 50 Berufe nach Zahlen des BIBB; ein Durchschnitt, kein Anspruch gegen einen bestimmten Betrieb |
-| `azubiklar_about` | Themen, Geltungsbereich, Gesetze, Stand der Texte und die Suche der Arbeitsagentur nach freien Plätzen |
+| Werkzeug | Beispielargumente | Wofür |
+|---|---|---|
+| `azubiklar_antworten` | `{"frage": "Wie viel Urlaub habe ich?"}` | kurze Antworten zu einer Frage oder einem Thema, jede Antwort zu einem Recht mit Paragraf |
+| `azubiklar_mindestverguetung` | `{"start_jahr": 2026, "ausbildungsjahr": 1}` | die gesetzliche Mindestvergütung (§ 17 BBiG) nach Startjahr 2024 bis 2027 und Ausbildungsjahr 1 bis 4, brutto im Monat, mit Fundstelle im Bundesgesetzblatt |
+| `azubiklar_tarifverguetung` | `{"beruf": "Tischler"}` | die durchschnittliche tarifliche Ausbildungsvergütung für 50 Berufe nach Zahlen des BIBB; ein Durchschnitt, kein Anspruch gegen einen bestimmten Betrieb |
+| `azubiklar_about` | `{}` | Themen, Geltungsbereich, Gesetze, Stand der Texte und die Suche der Arbeitsagentur nach freien Plätzen |
 
 Alle Werkzeuge sind kostenlos, lesen nur und brauchen keinen Schlüssel. Beschreibung des Servers:
 [mcp.azubiklar.de](https://mcp.azubiklar.de/).

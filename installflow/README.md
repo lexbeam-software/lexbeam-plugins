@@ -18,11 +18,11 @@ Anschlussunterlagen. Erst dann lassen sich die Regeln für Ihren Anschluss zuord
 
 ## Werkzeuge
 
-| Werkzeug | Wofür |
-|---|---|
-| `installflow_find_operator` | Betreiber nach Postleitzahl, Gemeinde, Namen oder MaStR-Nummer finden |
-| `installflow_operator_rules` | Technische Anschlussbedingungen, Ergänzungen, Anmeldeportal und Formulare mit Quellen nachlesen |
-| `installflow_coverage` | Datenstand, Abdeckung und Übereinstimmung mit der Modelljury prüfen |
+| Werkzeug | Beispielargumente | Wofür |
+|---|---|---|
+| `installflow_find_operator` | `{"query": "Dortmund"}` | Betreiber nach Postleitzahl, Gemeinde, Namen oder MaStR-Nummer finden |
+| `installflow_operator_rules` | `{"operator": "dortmunder-netz-gmbh"}` | Technische Anschlussbedingungen, Ergänzungen, Anmeldeportal und Formulare mit Quellen nachlesen |
+| `installflow_coverage` | `{}` | Datenstand, Abdeckung und Übereinstimmung mit der Modelljury prüfen |
 
 Alle drei Werkzeuge sind kostenlos. [Dokumentation](https://mcp.installflow.de/)
 

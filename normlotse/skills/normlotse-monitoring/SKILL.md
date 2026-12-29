@@ -13,7 +13,7 @@ description: Veröffentlichungen von Datenschutzaufsicht, DSK, EDSA, BSI, EU-Kom
    `days` bestimmt die Zahl der Tage vor der Wochengrenze (standardmäßig 30), `limit` die Zahl der Treffer.
 3. Nenne zuerst den Datenstand und die Verzögerung von einer Woche. Bei „Veraltet“ fehlen zudem alle
    Veröffentlichungen seit dem Datenstand. Wer nach den letzten sieben Tagen fragt, braucht die Originalquellen.
-   Gib ältere Meldungen nur mit ihrem tatsächlichen Zeitraum an.
+   Gib ältere Meldungen nur mit ihrem tatsächlichen Zeitraum an. Nenne gemeldete Lücken beim Quellenabruf.
 
 ## Antworten
 
